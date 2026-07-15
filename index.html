@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website CV Cá Nhân - Diệp Tuấn Anh</title>
+    <style>
+        :root {
+            --primary-color: #0d2b45;
+            --secondary-color: #203c56;
+            --accent-color: #0077b6;
+            --bg-light: #f4f7f6;
+            --text-dark: #333333;
+            --text-light: #ffffff;
+            --border-color: #d1d5db;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header section with deep blue inspiration */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--text-light);
+            padding: 40px;
+            text-align: center;
+            border-bottom: 5px solid var(--accent-color);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Main Content Grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            min-height: 600px;
+        }
+
+        /* Sidebar Styling */
+        .sidebar {
+            background-color: #1a365d;
+            color: var(--text-light);
+            padding: 30px;
+        }
+
+        .sidebar h3 {
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 8px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+        }
+
+        .sidebar h3:first-of-type {
+            margin-top: 0;
+        }
+
+        .info-list {
+            list-style: none;
+        }
+
+        .info-list li {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+            word-wrap: break-word;
+        }
+
+        .info-list strong {
+            color: #90cdf4;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+
+        .skill-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            border-left: 3px solid var(--accent-color);
+        }
+
+        /* Main Content Styling */
+        .main-content {
+            padding: 40px;
+            background: #ffffff;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .objective-text {
+            text-align: justify;
+            font-size: 1.05rem;
+            color: #4a5568;
+            background: #f7fafc;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+        }
+
+        .timeline-item {
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed var(--border-color);
+        }
+
+        .timeline-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .timeline-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .timeline-title {
+            font-weight: 700;
+            color: var(--secondary-color);
+            font-size: 1.1rem;
+        }
+
+        .timeline-date {
+            font-size: 0.9rem;
+            color: #718096;
+            font-style: italic;
+        }
+
+        .timeline-subtitle {
+            font-weight: 600;
+            color: #4a5568;
+            margin-bottom: 8px;
+        }
+
+        .experience-list {
+            margin-left: 20px;
+            color: #4a5568;
+        }
+
+        .experience-list li {
+            margin-bottom: 6px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+            .main-content, .sidebar {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>DIỆP TUẤN ANH</h1>
+            <p>Chuyên gia Nuôi trồng Thủy sản - Kỹ thuật công nghệ cao</p>
+        </header>
+
+        <div class="content-grid">
+            <!-- Sidebar (Thông tin cá nhân & Kỹ năng) -->
+            <aside class="sidebar">
+                <h3>Thông tin cá nhân</h3>
+                <ul class="info-list">
+                    <li><strong>Ngày sinh:</strong> 15/04/2002</li>
+                    <li><strong>Giới tính:</strong> NAM</li>
+                    <li><strong>Điện thoại:</strong> 0949.062.295</li>
+                    <li><strong>Email:</strong> anhn2001000@gmail.com</li>
+                    <li><strong>Địa chỉ:</strong> P. An Khánh, Q. Ninh Kiều, TP. Cần Thơ</li>
+                    <li><strong>Số định danh/CCCD:</strong> 096202007140</li>
+                </ul>
+
+                <h3>Kỹ năng</h3>
+                <div class="skills-grid">
+                    <div class="skill-item">Tin học văn phòng</div>
+                    <div class="skill-item">Giao tiếp</div>
+                    <div class="skill-item">Lập kế hoạch cơ bản</div>
+                    <div class="skill-item">Tiếng Anh B1</div>
+                    <div class="skill-item">Giải quyết vấn đề</div>
+                    <div class="skill-item">Làm việc nhóm</div>
+                    <div class="skill-item">Sử dụng AI để giải quyết công việc</div>
+                </div>
+            </aside>
+
+            <!-- Main Content (Mục tiêu, Giáo dục, Kinh nghiệm) -->
+            <main class="main-content">
+                <!-- Mục tiêu nghề nghiệp -->
+                <section class="section">
+                    <h2 class="section-title">Mục tiêu nghề nghiệp</h2>
+                    <p class="objective-text">
+                        Học thêm một số mô hình nuôi công nghệ cao, học cách phòng ngừa một số loại bệnh trong tôm thẻ chân trắng, sử dụng thiết bị công nghệ cao vào nuôi, phát triển nghề nuôi tôm ở quê hương.
+                    </p>
+                </section>
+
+                <!-- Giáo dục -->
+                <section class="section">
+                    <h2 class="section-title">Giáo dục</h2>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-header">
+                            <span class="timeline-title">Trường Đại học Cần Thơ</span>
+                            <span class="timeline-date">2020 – 2024</span>
+                        </div>
+                        <div class="timeline-subtitle">Kỹ sư Nuôi Trồng Thủy Sản</div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-header">
+                            <span class="timeline-title">Trường Đại học Cần Thơ</span>
+                            <span class="timeline-date">2026</span>
+                        </div>
+                        <div class="timeline-subtitle">Thạc sĩ Nuôi Trồng Thủy Sản</div>
+                    </div>
+                </section>
+
+                <!-- Kinh nghiệm làm việc -->
+                <section class="section">
+                    <h2 class="section-title">Kinh nghiệm chuyên môn</h2>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-header">
+                            <span class="timeline-title">Nuôi tôm công nghệ cao</span>
+                            <span class="timeline-date">2 năm kinh nghiệm</span>
+                        </div>
+                        <ul class="experience-list">
+                            <li>Có khả năng xử lý nhiều loại bệnh (cong thân, hoại tử cơ, phân trắng, ruột lỏng, teo gan tụy).</li>
+                            <li>Phân tích chuyên sâu chất lượng nước trong ao nuôi.</li>
+                            <li>Thành thạo cách sử dụng trang thiết bị nuôi tôm công nghệ cao.</li>
+                            <li>Biết cách trộn thuốc và thức ăn đúng liều lượng kỹ thuật.</li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+</body>
+</html>
